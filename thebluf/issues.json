@@ -3,6 +3,20 @@
  "author": "Shannon Vaughn",
  "issues": [
   {
+   "as_of": "2026-12-03",
+   "subject": "New Drone Command Gets a Clock; Government Hacks Galore; 8 Days Left in the CR",
+   "lines": [
+    "Pentagon memo sets Jan. 7 for naming the first Autonomous Warfare Command chief and targets operating capability by Oct. 1, 2027",
+    "FedRAMP will stop accepting new Rev5 applications on June 11, 2027",
+    "Space Force plans to add vendors to its $13B SATCOM program",
+    "Pentagon issues an RFI on munitions storage and admits it lacks a full picture of its own capacity",
+    "NSA calls for an immediate move to post-quantum encryption on National Security Systems",
+    "An AI-assisted intelligence error nearly led US forces to board a Chinese ship",
+    "Pentagon will grade acquisition leaders on whether they deliver open systems",
+    "Sikorsky wins a $1.8B sole-source Coast Guard helicopter deal paid from reconciliation money"
+   ]
+  },
+  {
    "as_of": "2026-11-26",
    "subject": "VC-Backed Defense Money Is Up 50x. Now the Hard Part.",
    "lines": [
